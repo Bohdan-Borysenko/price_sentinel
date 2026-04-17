@@ -1,0 +1,15 @@
+# Секреты (КРИТИЧЕСКИ ВАЖНО)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Docker
+.docker_temp/
+
+# База данных (если вдруг есть локальные файлы)
+*.db
